@@ -1,0 +1,58 @@
+
+# Jogo da Velha em Python
+
+Este projeto implementa o clássico **Jogo da Velha (Tic-Tac-Toe)** em Python, jogado por dois jogadores no terminal. O tabuleiro é representado por uma matriz 3x3 e o jogo termina quando há um vencedor ou empate.
+
+## Requisitos
+
+- Python 3.7 ou superior instalado
+- Terminal ou IDE que aceite entrada via `input()`
+
+## Instalação
+
+1. **Clone o repositório (opcional):**
+
+   ```bash
+   git clone 
+   cd jogo-da-velha
+   ```
+
+2. **Ou apenas crie um arquivo local:**
+
+   Crie um arquivo chamado `jogo_da_velha.py` e cole o código do jogo nele.
+
+##  Execução
+
+No terminal, execute o arquivo com Python:
+
+```bash
+python jogo_da_velha.py
+```
+
+Você verá o tabuleiro e será solicitado a inserir a linha e a coluna da jogada. Os jogadores se alternam até que alguém vença ou ocorra empate.
+
+## Funcionalidades
+
+- Dois jogadores: X e O
+- Validação de jogadas
+- Verificação de vitória ou empate
+- Exibição do tabuleiro após cada jogada
+- Loop de jogo com opção de reiniciar
+
+## Exemplo de uso
+
+```
+Tabuleiro:
+  |   |  
+---------
+  |   |  
+---------
+  |   |  
+
+Jogador X, é sua vez.
+Escolha a linha (0, 1 ou 2): 0
+Escolha a coluna (0, 1 ou 2): 1
+```
+
+
+
